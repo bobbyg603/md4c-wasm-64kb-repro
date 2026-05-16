@@ -1,0 +1,9 @@
+{
+  "name": "md4c-wasm-64kb-repro",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "react-native-enriched-markdown": "0.5.0"
+  }
+}
